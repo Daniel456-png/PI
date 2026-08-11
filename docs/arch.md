@@ -1,0 +1,11 @@
+- docs # pasta de documentos
+- arch.md # arquivo de arquitetura do sistema
+- Eco_Health # visão geral do app
+- node_modules # pasta de pacotes Node
+- public
+- src # projeto react
+- assets # pasta de arquivos usados
+- index.html
+- vite.config.js
+- Readme.md # visao geral
+- gitignore # arquivo ignorador

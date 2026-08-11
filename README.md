@@ -16,6 +16,7 @@ npm create @vite-pwa/pwa@latest
 ## fazer o save
 * git status ()
 * git push (empurrar a atualização)
+* git pull
 * git commit -m "title-of-commit"(salva a atualização com o nome)
 * git add . (adicionar todos os arquivos da raiz)
 * obs.: padrão de commit(commit patterns)
