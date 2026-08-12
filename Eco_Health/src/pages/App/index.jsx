@@ -1,8 +1,8 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
+import reactLogo from '../../assets/react.svg'
 import appLogo from '/favicon.svg'
-import PWABadge from './PWABadge.jsx'
-import './App.css'
+import PWABadge from '../../components/PWABadge/index'
+import './index.css'
 
 function App() {
   const [count, setCount] = useState(0)
