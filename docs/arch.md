@@ -55,5 +55,7 @@ meu-app-residuos/
         ├── context/
         │   └── AuthContext.jsx
         └── utils/
-            ├── constants.js
-            └── formatters.js
+        │    ├── constants.js
+        │    └── formatters.js
+        ├── routes/
+        │   └── AppRoutes.jsx    
