@@ -13,7 +13,7 @@ function App() {
 
   return (
     <>
-          <h1>Ultraseven</h1>
+          <h1>Louding</h1>
       <PWABadge />
     </>
   )

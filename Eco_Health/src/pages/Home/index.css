@@ -1,0 +1,223 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f1f5f9;
+}
+
+/* Container principal (fundo azul do protótipo) */
+.app-container {
+  background-color: #84b3f9;
+  min-height: 100vh;
+  padding-bottom: 80px; /* Garante que a navbar fixa não cubra os cards */
+  font-family: Arial, Helvetica, sans-serif;
+  max-width: 480px;
+  margin: 0 auto;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+main {
+  padding: 0 16px;
+}
+
+/* Section Banner (Indicadores Rápidos) */
+.banner-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+}
+
+.banner-icon {
+  font-size: 1.8rem;
+}
+
+.banner-section h2 {
+  margin: 0;
+  font-size: 1.3rem;
+  color: #0d1b2a;
+  font-weight: 700;
+}
+
+/* Div Estatísticas */
+.card-estatisticas {
+  background-color: #1c255c;
+  border-radius: 14px;
+  padding: 14px 18px;
+  color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.estatisticas-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.stats-icon {
+  font-size: 1.8rem;
+}
+
+.estatisticas-header h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.estatisticas-dados p {
+  margin: 3px 0;
+  font-size: 0.8rem;
+  color: #4ade80; /* Texto verde neon */
+  text-align: right;
+}
+
+/* Div Itens (Grid do Menu em 2 Colunas) */
+#itens {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.menuItem {
+  background-color: #ffffff;
+  border: none;
+  border-radius: 16px;
+  padding: 18px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.06);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.menuItem:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.menu-icon {
+  font-size: 2.2rem;
+}
+
+.menuItem h3 {
+  margin: 8px 0 4px 0;
+  font-size: 1.05rem;
+  color: #111827;
+  font-weight: 700;
+}
+
+.menuItem p {
+  margin: 0;
+  font-size: 0.75rem;
+  color: #4b5563;
+  line-height: 1.25;
+}
+
+/* Seção Coletores Disponíveis (Estilo WhatsApp) */
+.coletores-section {
+  margin-top: 10px;
+}
+
+.coletores-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.coletor-icon {
+  font-size: 1.8rem;
+}
+
+.coletores-title h2 {
+  margin: 0;
+  font-size: 1.3rem;
+  color: #0d1b2a;
+  font-weight: 700;
+}
+
+.coletor-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.coletor-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  flex-shrink: 0;
+}
+
+.avatar-f { background-color: #fde047; }
+.avatar-m { background-color: #bfdbfe; }
+
+.coletor-info {
+  flex: 1;
+  font-size: 0.8rem;
+}
+
+.coletor-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2px;
+}
+
+.coletor-top strong {
+  font-size: 0.95rem;
+  color: #1f2937;
+}
+
+.coletor-top span {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+.coletor-info p {
+  margin: 2px 0;
+  color: #4b5563;
+}
+
+.coletor-status {
+  text-align: right;
+  font-size: 0.7rem;
+  max-width: 120px;
+}
+
+.badge-disponivel {
+  color: #15803d;
+  font-weight: 700;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.coletor-status p {
+  margin: 0;
+  color: #1f2937;
+}
+
+.coletor-status small {
+  color: #6b7280;
+  font-size: 0.68rem;
+  line-height: 1.1;
+  display: block;
+}
