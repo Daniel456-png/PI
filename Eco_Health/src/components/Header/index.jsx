@@ -1,12 +1,9 @@
 import './index.css';
 export default function Header(){
     return(
-        <header>
-            <div id="applogo">
-                <img src="/logo_Eco_Health.png" alt="logo" />
-                <p>Bem vindo ao EcoHealth, Gestão Inteligente de Resíduos</p>
-                <button className="logout">Logout</button>
-            </div>
-        </header>
+        <header className="main-header">
+            <img src="/assets/icons/logo_header.svg" alt="logo" width="65"/>
+            <p>EcoHealth</p>
+      </header>
     )
 }

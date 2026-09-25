@@ -1,42 +1,12 @@
-.app-header {
-  background-color: #19204d;
-  color: #ffffff;
-  padding: 16px 20px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  border-radius: 0 0 20px 20px;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+header{
+    background-color: var(--ForegroundBgColor);
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 1rem;
+    gap: 5rem
 }
 
-.user-avatar {
-  font-size: 1.8rem;
-  background-color: #3b82f6;
-  width: 48px;
-  height: 48px;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.header-title {
-  text-align: center;
-  flex: 1;
-}
-
-.header-title h1 {
-  margin: 0;
-  font-size: 1.5rem;
-  font-weight: 700;
-}
-
-.header-title p {
-  margin: 2px 0 0 0;
-  font-size: 0.72rem;
-  color: #a5b4fc;
-}
-
-.header-action {
-  font-size: 1.8rem;
+header p{
+    font-size: 1.5rem;
 }

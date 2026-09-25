@@ -1,22 +1,19 @@
-import { useState, useEffect } from 'react'
-import PWABadge from '../../components/PWABadge/index'
-import './index.css'
+import { useEffect } from 'react'
+import PWABadge from '../../components/PWABadge/index.jsx'
 
-function App() {
- useEffect(() => {
-  const timer = setTimeout(()=> {
-    window.location.href = "/home";
-  },3000);
+export default function App() {
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      window.location.href = "/home";
+    }, 3000);
 
-  return () => clearTimeout(timer);
- }, []);
+    return () => clearTimeout(timer);
+  }, []);
 
   return (
     <>
-          <h1>Louding</h1>
+      <h1>Carregando..</h1>
       <PWABadge />
     </>
   )
 }
-
-export default App

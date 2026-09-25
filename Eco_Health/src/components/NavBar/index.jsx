@@ -3,22 +3,13 @@ import './index.css'
 
 export default function Navbar() {
   return (
-    <nav className="app-navbar">
-      <button className="nav-button active" aria-label="Início">
-        <span className="nav-icon">🏪</span>
-      </button>
-
-      <button className="nav-button" aria-label="Coletores">
-        <span className="nav-icon">👷</span>
-      </button>
-
-      <button className="nav-button" aria-label="Configurações">
-        <span className="nav-icon">⚙️</span>
-      </button>
-
-      <button className="nav-button" aria-label="Relatórios">
-        <span className="nav-icon">📊</span>
-      </button>
+    <nav className="main-nav">
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
     </nav>
   )
 }
