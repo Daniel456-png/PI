@@ -9,12 +9,29 @@ import ButtonMenuHome from '../../components/ButtonMenuHome/index.jsx';
 export default function Home() {
   const botao = [
         {'icon': 'rastreabilidade',  'desc': 'Acompanhe o destino dos resíduos.'}, 
-        {'icon': 'MTR',  'desc': 'Emita e consulte documentos de transporte.'}, 
-        {'icon': 'Treinamento',  'desc': 'Acesse cursos e materiais educativos '}, 
+        {'icon': 'mtr',  'desc': 'Emita e consulte documentos de transporte.'}, 
+        {'icon': 'treinamento',  'desc': 'Acesse cursos e materiais educativos '}, 
         {'icon': 'calendario',  'desc': 'Veja coletas, eventos e prazos.'}, 
         {'icon': 'triagem',  'desc': 'Classifique os resíduos corretamente.'}, 
         {'icon': 'armazenamento',  'desc': 'Gerencie o armazenamento de reziduos.'}
     ];
+    const coletor =
+     [{'id': 1,
+    'nome': 'Alberto',
+    'avatar': 'coletor',
+    'cidade': 'Recife',
+    'telefone': '(81) 9786 8347',
+    'pesoColetado': '48kg',
+    'entregasRealizadas': 12,
+    'disponivel': true},
+     {'id': 2,
+    'nome': 'Julia',
+    'avatar': 'coletora',
+    'cidade': 'Piedade',
+    'telefone': '(81) 1330 7751',
+    'pesoColetado': '14kg',
+    'entregasRealizadas': 25,
+    'disponivel': true}];
   return (
      <>
       {/* Header (Cabeçalho) */}
@@ -31,6 +48,7 @@ export default function Home() {
             <div className="grid">
                 {botao.map((botao, index) => (
                     <ButtonMenuHome
+                      key={index}
                       icon={botao.icon}
                       desc={botao.desc}
                     />
@@ -38,7 +56,24 @@ export default function Home() {
             </div>
         </section>
         {/* coletores disponiveis */}
-        <ColetoresHome />
+        <section className="coletores">
+            <h2> Coletores disponíveis</h2>
+            <div className="grid">
+                {coletor.map((coletor, index) => (
+                    <ColetoresHome
+                     key={index}
+                     id ={coletor.id}
+                     nome ={coletor.nome}
+                     avatar ={coletor.avatar}
+                     cidade ={coletor.cidade}
+                     telefone ={coletor.telefone}
+                     pesoColetado ={coletor.pesoColetado}
+                     entregasRealizadas ={coletor.entregasRealizadas}
+                     disponivel ={coletor.disponivel}
+                    />
+                ))}
+            </div>
+        </section>
       </main>
 
       {/* Nav (Navegação/Menu) */}

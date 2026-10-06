@@ -9,3 +9,17 @@
     grid-template-rows: auto;
     gap: 1rem;
 }
+
+.coletores{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.coletores .grid{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
