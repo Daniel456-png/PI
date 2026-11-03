@@ -1,0 +1,72 @@
+{
+    "hospitais": [
+        {
+            "id": 1,
+            "nome": "Hospital Exemplo",
+            "endereco": "Avenida da Silva Sauro, 100 - Recife",
+            "cnpj": "00.000.000/0000-00",
+            "telefone": "(81) 00000-0000",
+            "parceiros": ["Parceiro Exemplo"]
+        }
+    ],
+    "coletores": [
+        {
+            "id": 1,
+            "nome": "Alex Silva",
+            "avatar": "coletor",
+            "cidade": "Recife",
+            "telefone": "(81) 00000-0001",
+            "email": "alex@example.com",
+            "certificado": true,
+            "pesoColetado": "48 kg",
+            "entregasRealizadas": 12,
+            "disponivel": true
+        },
+        {
+            "id": 2,
+            "nome": "Joana Lima",
+            "avatar": "coletora",
+            "cidade": "Jaboatão dos Guararapes",
+            "telefone": "(81) 00000-0002",
+            "email": "joana@example.com",
+            "certificado": false,
+            "pesoColetado": "14 kg",
+            "entregasRealizadas": 5,
+            "disponivel": false
+        }
+    ],
+    "residuos": [
+        {
+            "id": 1,
+            "hospitalId": 1,
+            "pesoKg": 12,
+            "categoria": "reciclavel",
+            "local": "Hospital Exemplo",
+            "armazenamentoPercentual": 45
+        },
+        {
+            "id": 2,
+            "hospitalId": 1,
+            "pesoKg": 3.5,
+            "categoria": "organico",
+            "local": "Hospital Exemplo",
+            "armazenamentoPercentual": 70
+        }
+    ],
+    "coletas": [
+        {
+            "id": 1,
+            "hospitalId": 1,
+            "coletorId": 1,
+            "dataHora": "2026-11-05T19:07:00Z",
+            "status": "agendada"
+        },
+        {
+            "id": 2,
+            "hospitalId": 1,
+            "coletorId": 2,
+            "dataHora": "2026-11-15T15:00:00Z",
+            "status": "pendente"
+        }
+    ]
+}
