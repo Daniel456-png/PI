@@ -1,0 +1,12 @@
+header{
+    background-color: var(--ForegroundBgColor);
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 1rem;
+    gap: 5rem
+}
+
+header p{
+    font-size: 1.5rem;
+}

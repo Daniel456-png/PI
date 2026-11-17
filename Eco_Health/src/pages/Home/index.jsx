@@ -8,12 +8,12 @@ import ButtonMenuHome from '../../components/ButtonMenuHome/index.jsx';
 
 export default function Home() {
   const botao = [
-        {'icon': 'rastreabilidade',  'desc': 'Acompanhe o destino dos resíduos.'}, 
-        {'icon': 'mtr',  'desc': 'Emita e consulte documentos de transporte.'}, 
-        {'icon': 'treinamento',  'desc': 'Acesse cursos e materiais educativos '}, 
-        {'icon': 'calendario',  'desc': 'Veja coletas, eventos e prazos.'}, 
-        {'icon': 'triagem',  'desc': 'Classifique os resíduos corretamente.'}, 
-        {'icon': 'armazenamento',  'desc': 'Gerencie o armazenamento de reziduos.'}
+        {'icon': 'rastreabilidade',  'desc': 'Acompanhe o destino dos resíduos.', 'route': '/home'}, 
+        {'icon': 'mtr',  'desc': 'Emita e consulte documentos de transporte.', 'route': '/home'}, 
+        {'icon': 'treinamento',  'desc': 'Acesse cursos e materiais educativos ', 'route': '/home'}, 
+        {'icon': 'calendario',  'desc': 'Veja coletas, eventos e prazos.', 'route': '/calendario'}, 
+        {'icon': 'triagem',  'desc': 'Classifique os resíduos corretamente.', 'route': '/home'}, 
+        {'icon': 'armazenamento',  'desc': 'Gerencie o armazenamento de reziduos.', 'route': '/armazenamento'}
     ];
     const coletor =
      [{'id': 1,
@@ -51,6 +51,7 @@ export default function Home() {
                       key={index}
                       icon={botao.icon}
                       desc={botao.desc}
+                      route={botao.route}
                     />
                 ))}
             </div>
