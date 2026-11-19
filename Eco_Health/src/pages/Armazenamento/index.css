@@ -1,0 +1,349 @@
+.armazenamento-page {
+  background-color: #9bbcf5;
+  min-height: 100vh;
+  padding: 14px 12px 92px; /* espaço inferior para não ficar atrás da Navbar fixa */
+  display: flex;
+  justify-content: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.armazenamento-container {
+  width: 100%;
+  max-width: 440px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* --- CARDS BASE --- */
+.card-branco {
+  background-color: #ffffff;
+  border-radius: 18px;
+  padding: 12px;
+  box-shadow: 0 3px 10px rgba(24, 52, 110, 0.08);
+}
+
+/* --- GRID SUPERIOR --- */
+.grid-superior {
+  display: grid;
+  grid-template-columns: 112px 1fr;
+  gap: 12px;
+  align-items: stretch;
+}
+
+/* Coluna Esquerda: Capacidade Utilizada */
+.card-capacidade {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+  padding: 12px 8px;
+}
+
+.titulo-capacidade {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: #1e293b;
+  line-height: 1.2;
+}
+
+.porcentagem-capacidade {
+  font-size: 1.65rem;
+  font-weight: 700;
+  color: #38b848;
+  margin: 6px 0 10px;
+}
+
+.barra-vertical-fundo {
+  width: 58px;
+  flex: 1;
+  min-height: 180px;
+  background-color: #c8daf5;
+  border-radius: 10px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.barra-vertical-preenchimento {
+  width: 100%;
+  background-color: #5ee672;
+  border-radius: 10px;
+  transition: height 0.3s ease;
+}
+
+.unidade-saude {
+  font-size: 0.72rem;
+  color: #334155;
+  margin-top: 10px;
+  line-height: 1.2;
+}
+
+/* Coluna Direita */
+.coluna-direita {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.titulo-secao-card {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.card-foto-atual {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.foto-residuos {
+  width: 100%;
+  height: 105px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Materiais Armazenados */
+.card-materiais {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.materiais-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.icone-materiais {
+  font-size: 1.15rem;
+}
+
+.lista-materiais {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.item-material {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.92rem;
+  color: #1e293b;
+}
+
+.material-nome-grupo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.material-icone {
+  font-size: 1.15rem;
+}
+
+.material-peso {
+  font-weight: 500;
+}
+
+.total-armazenado {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.92rem;
+  color: #1e293b;
+  margin-top: 2px;
+}
+
+.total-armazenado strong {
+  font-weight: 700;
+}
+
+.caixa-destaque {
+  text-align: center;
+  font-size: 2.3rem;
+  line-height: 1;
+  margin-top: 2px;
+}
+
+/* --- BANNER NÍVEL SEGURO --- */
+.banner-status-seguro {
+  background-color: #82d992;
+  border-radius: 16px;
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.status-bloco-esquerda {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  flex: 1.25;
+}
+
+.icone-escudo {
+  font-size: 1.6rem;
+  line-height: 1;
+  margin-top: 2px;
+}
+
+.status-titulo-verde {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #269c39;
+  margin-bottom: 2px;
+}
+
+.status-descricao {
+  font-size: 0.72rem;
+  color: #1e293b;
+  line-height: 1.25;
+}
+
+.divisor-vertical {
+  width: 1.5px;
+  align-self: stretch;
+  background-color: #5b82c4;
+}
+
+.status-bloco-direita {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: 1;
+  justify-content: flex-end;
+}
+
+.icone-grafico {
+  font-size: 1.5rem;
+}
+
+.limite-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  line-height: 1.15;
+}
+
+.limite-label {
+  font-size: 0.76rem;
+  color: #1e293b;
+  font-weight: 500;
+}
+
+.limite-valor {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.disponivel-texto {
+  font-size: 0.65rem;
+  color: #1e293b;
+}
+
+/* --- BANNER ÚLTIMA COLETA / ATUALIZAÇÃO --- */
+.banner-datas {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 12px;
+}
+
+.data-bloco {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icone-calendario-azul,
+.icone-relogio-azul {
+  font-size: 1.8rem;
+}
+
+.data-conteudo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  line-height: 1.2;
+}
+
+.data-rotulo {
+  font-size: 0.76rem;
+  color: #1e293b;
+}
+
+.data-principal {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.data-sub {
+  font-size: 0.7rem;
+  color: #475569;
+}
+
+.divisor-suave {
+  background-color: #93b4ec;
+}
+
+/* --- BOTÃO SOLICITAR COLETA --- */
+.btn-solicitar-coleta {
+  width: 100%;
+  background-color: #c8f7cf;
+  border: none;
+  border-radius: 18px;
+  padding: 14px 16px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 3px 10px rgba(24, 52, 110, 0.08);
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.btn-solicitar-coleta:hover {
+  background-color: #b7f2c0;
+  transform: translateY(-1px);
+}
+
+.btn-coleta-topo {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.icone-caminhao-coleta {
+  font-size: 2rem;
+}
+
+.btn-coleta-texto {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #36b547;
+}
+
+.seta-direita {
+  font-size: 1.6rem;
+  color: #36b547;
+  line-height: 1;
+}
+
+.btn-coleta-subtexto {
+  font-size: 0.76rem;
+  color: #36b547;
+  margin-top: 4px;
+}
