@@ -12,7 +12,7 @@ export default function Home() {
         {'icon': 'mtr',  'desc': 'Emita e consulte documentos de transporte.', 'route': '/home'}, 
         {'icon': 'treinamento',  'desc': 'Acesse cursos e materiais educativos ', 'route': '/home'}, 
         {'icon': 'calendario',  'desc': 'Veja coletas, eventos e prazos.', 'route': '/calendario'}, 
-        {'icon': 'triagem',  'desc': 'Classifique os resíduos corretamente.', 'route': '/home'}, 
+        {'icon': 'triagem',  'desc': 'Classifique os resíduos corretamente.', 'route': '/Triagem'}, 
         {'icon': 'armazenamento',  'desc': 'Gerencie o armazenamento de reziduos.', 'route': '/armazenamento'}
     ];
     const coletor =

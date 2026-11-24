@@ -13,6 +13,7 @@ export default function AppRoutes(){
                 <Route path='/home' element={<Home />}/>
                 <Route path='/calendario' element={<Calendario />}/>
                 <Route path='/armazenamento' element={<Armazenamento />}/>
+                <Route path='/Triagem' element={<Triagem />}/>
             </Routes>
         </Router>
         </>
