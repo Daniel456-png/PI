@@ -1,9 +1,9 @@
 import './index.css';
-export default function Header(){
+export default function Header({ logo, title }) {
     return(
         <header className="main-header">
-            <img src="/assets/icons/logo_header.svg" alt="logo" width="65"/>
-            <p>EcoHealth</p>
+            <img src={logo} alt="logo" width="65"/>
+            <p>{title}</p>
       </header>
     )
 }

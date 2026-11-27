@@ -1,4 +1,4 @@
-import HeaderCalendar from '../../components/HeaderCalendar/index.jsx';
+import Header from '../../components/Header/index.jsx';
 import BannerCalendar from '../../components/BannerCalendar/index.jsx';
 import Calendar from '../../components/Calendar/index.jsx';
 import Navbar from '../../components/NavBar/index.jsx';
@@ -48,7 +48,10 @@ export default function Calendario() {
 
   return (
     <div className="calendario-page">
-      <HeaderCalendar />
+          <Header
+           logo="/assets/icons/calendario.svg"
+           title="Calendario"
+           />
       <BannerCalendar />
       <Calendar />
 

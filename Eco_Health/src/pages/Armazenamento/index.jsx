@@ -1,5 +1,5 @@
 
-import HeaderArmazenamento from '../../components/HeaderArmazenamento/index.jsx';
+import Header from '../../components/Header/index.jsx';
 import Navbar from '../../components/NavBar/index.jsx';
 import './index.css';
 
@@ -33,7 +33,10 @@ export default function Armazenamento() {
 
   return (
     <>
-      <HeaderArmazenamento />
+      <Header
+      logo="/assets/icons/lixo_home.svg"
+      title="Armazenamento"
+      />
 
       <main className="armazenamento-page">
         <div className="armazenamento-container">

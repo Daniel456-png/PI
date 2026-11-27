@@ -8,7 +8,7 @@ import ButtonMenuHome from '../../components/ButtonMenuHome/index.jsx';
 
 export default function Home() {
   const botao = [
-        {'icon': 'rastreabilidade',  'desc': 'Acompanhe o destino dos resíduos.', 'route': '/home'}, 
+        {'icon': 'rastreabilidade',  'desc': 'Acompanhe o destino dos resíduos.', 'route': '/Rastreabilidade'}, 
         {'icon': 'mtr',  'desc': 'Emita e consulte documentos de transporte.', 'route': '/home'}, 
         {'icon': 'treinamento',  'desc': 'Acesse cursos e materiais educativos ', 'route': '/home'}, 
         {'icon': 'calendario',  'desc': 'Veja coletas, eventos e prazos.', 'route': '/calendario'}, 
@@ -35,7 +35,10 @@ export default function Home() {
   return (
      <>
       {/* Header (Cabeçalho) */}
-      <Header />
+      <Header
+      logo="/assets/icons/logo_header.svg"
+      title="EcoHealth"
+      />
 
       {/* Banner (Destaque principal) */}
       <BannerHome />
