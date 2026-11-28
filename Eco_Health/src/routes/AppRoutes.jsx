@@ -5,6 +5,7 @@ import Calendario from '../pages/Calendario/index.jsx'
 import Armazenamento from '../pages/Armazenamento/index.jsx'
 import Triagem from '../pages/Triagem/index.jsx';
 import Rastreabilidade from '../pages/Rastreabilidade/index.jsx';
+import Inicio from '../pages/Inicio/index.jsx';
 
 export default function AppRoutes(){
     return(
@@ -15,8 +16,9 @@ export default function AppRoutes(){
                 <Route path='/home' element={<Home />}/>
                 <Route path='/calendario' element={<Calendario />}/>
                 <Route path='/armazenamento' element={<Armazenamento />}/>
-                <Route path='/Triagem' element={<Triagem />}/>
-                <Route path='/Rastreabilidade' element={<Rastreabilidade />}/>
+                <Route path='/triagem' element={<Triagem />}/>
+                <Route path='/rastreabilidade' element={<Rastreabilidade />}/>
+                <Route path='/inicio' element={<Inicio />}/>
             </Routes>
         </Router>
         </>
