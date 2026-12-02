@@ -6,7 +6,7 @@ Projeto Template PI do 2 C de 2026
 npm create @vite-pwa/pwa@latest
 * p2: aceitar pwa
 * p3: escrever o nome do projeto
-* p4: selecionar o react
+* p4: selecionar o react 
 * p5: aceitar valores padrão de PWA Name, Short Name, Description e Theme Color
 * p6: adicionar linguagem
 * p7: escolher estrategia generateSW

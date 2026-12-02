@@ -1,48 +1,79 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 .pagina {
-background-color:#AFE4EE;
-min-height: 100vh;
-display: flex;
-justify-content: center;
-flex-direction: column;
-align-items: center;
-text-align: center;
-padding: 0.5rem;
+  background-color: #AFE4EE;
+  min-height: 100vh;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+  padding: 20px;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
-.titulo{
-margin-bottom: 10px;
-display: flex;
-justify-content: center;
-color: #074FF8;
-font-size: 40px;
+
+.titulo {
+  margin-bottom: 10px;
+  color: #074FF8;
+  font-size: 40px;
 }
-.subtitulo{
-margin-bottom: 5px ;
-display: flex;
-justify-content: center;
-color: #1233B9;
-font-size: 30px;
+
+.subtitulo {
+  margin-bottom: 5px;
+  color: #1233B9;
+  font-size: 30px;
 }
-.nome-app{
-margin-bottom:10px;
-display: flex;
-justify-content: center;
- color:#0736bd;
- font-size: 30px;
+
+.nome-app {
+  margin-bottom: 30px;
+  color: #0736bd;
+  font-size: 30px;
 }
-.Entrar{
- margin-bottom: 10px;
- width: 250px;
- height: 40px;
- font-size: 25px;
- border-radius: 15px;
- background-color: #08b4ae;
- color: white;
+
+.Entrar {
+  margin-bottom: 15px;
+  width: 250px;
+  height: 45px;
+
+  font-size: 22px;
+  border: none;
+  border-radius: 15px;
+
+  background-color: #08b4ae;
+  color: white;
+
+  cursor: pointer;
 }
-.Criar-conta{
-    width: 250px;
-    height: 40px;
-    font-size: 25px;
-    border-radius: 15px;
-    background-color: #9299e9;
-    color: #1536b9;
-} 
+
+.Criar-conta {
+  width: 250px;
+  height: 45px;
+
+  font-size: 22px;
+  border: none;
+  border-radius: 15px;
+
+  background-color: #9299e9;
+  color: #1536b9;
+
+  cursor: pointer;
+}
+
+.Entrar:hover {
+  background-color: #079b96;
+}
+
+.Criar-conta:hover {
+  background-color: #7d85dc;
+}

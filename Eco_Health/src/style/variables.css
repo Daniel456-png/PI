@@ -1,4 +1,4 @@
-/* @import url('./font.css'); */
+@import url('./font.css');
 :root {
   /* Variables */
   --PrimaryBgColor: #96BCFF;
@@ -9,6 +9,10 @@
   /* Default Settings */
   color: var(--PrimaryColor);
   background-color: var(--PrimaryBgColor);
+
+  font-family: "Lalezar", sans-serif;
+  font-weight: 400;
+  font-style: normal;
   
 }
 

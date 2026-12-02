@@ -7,7 +7,7 @@ export default function App() {
 
   useEffect(() => {
     const timer = setTimeout(() => {
-      navigate('/home')
+      navigate('/inicio')
     }, 3000);
 
     return () => clearTimeout(timer);
