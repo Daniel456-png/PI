@@ -6,6 +6,7 @@ import Armazenamento from '../pages/Armazenamento/index.jsx'
 import Triagem from '../pages/Triagem/index.jsx';
 import Rastreabilidade from '../pages/Rastreabilidade/index.jsx';
 import Inicio from '../pages/Inicio/index.jsx';
+import Treinamento from '../pages/Treinamento/index.jsx';
 
 export default function AppRoutes(){
     return(
@@ -19,6 +20,7 @@ export default function AppRoutes(){
                 <Route path='/triagem' element={<Triagem />}/>
                 <Route path='/rastreabilidade' element={<Rastreabilidade />}/>
                 <Route path='/inicio' element={<Inicio />}/>
+                <Route path='/treinamento' element={<Treinamento />}/>
             </Routes>
         </Router>
         </>

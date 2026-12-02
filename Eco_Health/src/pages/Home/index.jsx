@@ -10,7 +10,7 @@ export default function Home() {
   const botao = [
         {'icon': 'rastreabilidade',  'desc': 'Acompanhe o destino dos resíduos.', 'route': '/Rastreabilidade'}, 
         {'icon': 'mtr',  'desc': 'Emita e consulte documentos de transporte.', 'route': '/home'}, 
-        {'icon': 'treinamento',  'desc': 'Acesse cursos e materiais educativos ', 'route': '/home'}, 
+        {'icon': 'treinamento',  'desc': 'Acesse cursos e materiais educativos ', 'route': '/Treinamento'}, 
         {'icon': 'calendario',  'desc': 'Veja coletas, eventos e prazos.', 'route': '/calendario'}, 
         {'icon': 'triagem',  'desc': 'Classifique os resíduos corretamente.', 'route': '/Triagem'}, 
         {'icon': 'armazenamento',  'desc': 'Gerencie o armazenamento de reziduos.', 'route': '/armazenamento'}
