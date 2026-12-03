@@ -1,0 +1,326 @@
+.treinamento-container {
+  min-height: 100vh;
+  background-color: #b5e4ee;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 80px; /* Espaço para a Navbar */
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.treinamento-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px 14px;
+  gap: 14px;
+}
+
+/* --- Banner Superior --- */
+.banner-card {
+  width: 100%;
+  max-width: 420px;
+  background-color: #f4f7f9;
+  border-radius: 16px;
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  position: relative;
+  overflow: hidden;
+}
+
+.banner-left {
+  display: flex;
+  flex-direction: column;
+  z-index: 2;
+}
+
+.banner-title {
+  color: #1e70d6;
+  font-size: 0.95rem;
+  font-weight: 800;
+  margin: 0 0 4px 0;
+}
+
+.banner-subtitle {
+  color: #1e70d6;
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 8px 30px;
+}
+
+.banner-globe-icon {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+}
+
+.banner-center {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.banner-persona {
+  height: 95px;
+  object-fit: contain;
+}
+
+.banner-right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.progress-circle {
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  background: conic-gradient(#53df92 0% 78%, #e1e6ea 78% 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.progress-inner {
+  width: 66px;
+  height: 66px;
+  border-radius: 50%;
+  background-color: #f4f7f9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.progress-value {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #2c353d;
+  line-height: 1;
+}
+
+.progress-value small {
+  font-size: 0.75rem;
+}
+
+.progress-label {
+  font-size: 0.48rem;
+  font-weight: 700;
+  color: #5c6873;
+  margin-top: 2px;
+}
+
+/* --- Faixa Seu Percurso --- */
+.percurso-banner {
+  width: 100%;
+  max-width: 420px;
+  background-color: #212b54;
+  border-radius: 12px;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+.percurso-icon-left {
+  width: 46px;
+  height: 46px;
+  object-fit: contain;
+}
+
+.percurso-title {
+  color: #ffffff;
+  font-size: 1.35rem;
+  font-weight: 800;
+  margin: 0;
+}
+
+.percurso-icon-right {
+  width: 68px;
+  height: 44px;
+  object-fit: contain;
+}
+
+/* --- Módulos --- */
+.modulos-section {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.modulos-count {
+  color: #ffffff;
+  font-size: 1.3rem;
+  font-weight: 800;
+  margin: 0 0 10px 0;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.modulos-list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.modulo-card {
+  width: 100%;
+  border-radius: 10px;
+  padding: 6px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+  transition: transform 0.15s ease;
+}
+
+.modulo-card:not(.bloqueado) {
+  cursor: pointer;
+}
+
+.modulo-card:not(.bloqueado):active {
+  transform: scale(0.98);
+}
+
+.modulo-icon {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.modulo-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 0 6px;
+}
+
+.modulo-titulo {
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: #111111;
+  line-height: 1.15;
+}
+
+.modulo-subtitulo {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-top: 2px;
+}
+
+.modulo-status-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 72px;
+}
+
+.modulo-status-text {
+  font-size: 0.65rem;
+  font-weight: 800;
+  margin-bottom: 2px;
+}
+
+.status-concluido {
+  color: #46e835;
+}
+
+.status-andamento {
+  color: #2463eb;
+}
+
+.status-bloqueado {
+  color: #5b6d7c;
+}
+
+.modulo-truck-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.modulo-truck {
+  width: 46px;
+  height: 28px;
+  object-fit: contain;
+}
+
+.badge-icon {
+  position: absolute;
+  right: -4px;
+  bottom: 0;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+.badge-sync {
+  color: #2463eb;
+}
+
+/* --- Rodapé Concluindo Módulos --- */
+.conclusao-section {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 6px;
+}
+
+.btn-continuar {
+  background-color: #244f4d;
+  color: #ffffff;
+  border: none;
+  border-radius: 12px 12px 0 0;
+  padding: 6px 26px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.conclusao-box {
+  width: 100%;
+  background-color: #f6f8fa;
+  border-radius: 14px;
+  padding: 12px 10px 10px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.conclusao-title {
+  color: #5ce63a;
+  font-size: 1rem;
+  font-weight: 800;
+  margin: 0 0 12px 0;
+}
+
+.conclusao-icons {
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 4px;
+}
+
+.conclusao-icons img {
+  height: 44px;
+  width: auto;
+  max-width: 15%;
+  object-fit: contain;
+}
+
+.conclusao-icons img:first-child {
+  height: 54px; /* Pilha de livros ligeiramente maior */
+}
