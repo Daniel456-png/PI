@@ -8,6 +8,8 @@ import Rastreabilidade from '../pages/Rastreabilidade/index.jsx';
 import Inicio from '../pages/Inicio/index.jsx';
 import Treinamento from '../pages/Treinamento/index.jsx';
 import Login from '../pages/Login/index.jsx';
+import Configuraçao from '../pages/Configuraçao/index.jsx';
+
 export default function AppRoutes(){
     return(
         <>
@@ -22,6 +24,7 @@ export default function AppRoutes(){
                 <Route path='/inicio' element={<Inicio />}/>
                 <Route path='/treinamento' element={<Treinamento />}/>
                 <Route path='/login' element={<Login/>}/>
+                <Route path='/Configuraçao' element={<Configuraçao/>}/>
             </Routes>
         </Router>
         </>

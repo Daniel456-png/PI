@@ -10,7 +10,7 @@ export default function Navbar() {
     { id: 'inicio', label: 'Início', icon: 'home_navbar.svg', route: '/home' },
     { id: 'coletas', label: 'Coletas', icon: 'coletas_navbar.svg', route: '/home' },
     { id: 'parceiras', label: 'Parceiras', icon: 'parcerias_navbar.svg', route: '/home' },
-    { id: 'configuracoes', label: 'Configurações', icon: 'configuracao_navbar.svg', route: '/home' },
+    { id: 'configuracoes', label: 'Configurações', icon: 'configuracao_navbar.svg', route: '/Configuraçao' },
   ]
 
   return (
