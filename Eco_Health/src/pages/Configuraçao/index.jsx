@@ -3,12 +3,12 @@ import './index.css';
 import Navbar from '../../components/NavBar/index.jsx';
 
 
-export default function Rastreabilidade() {
+export default function Configuracao() {
   return (
     <>
     <Header
-            logo="/assets/icons/TreinamentoPage.svg"
-            title="Treinamento"
+            logo="/assets/icons/Configuracao_Page.svg"
+            title="configuração"
           />
           <Navbar/>
     </>
