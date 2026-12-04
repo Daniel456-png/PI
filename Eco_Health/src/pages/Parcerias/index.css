@@ -1,0 +1,254 @@
+.parcerias-container {
+  min-height: 100vh;
+  background-color: #a6e3ed;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  padding-bottom: 90px; /* Espaço para a Navbar fixa */
+}
+
+.parcerias-content {
+  width: 100%;
+  max-width: 440px;
+  margin: 0 auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-sizing: border-box;
+}
+
+/* --- Abas Superiores --- */
+.parcerias-tabs {
+  display: flex;
+  background-color: #b4bce6;
+  border-radius: 12px;
+  overflow: hidden;
+  width: 90%;
+  margin: 0 auto;
+}
+
+.tab-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border: none;
+  background: transparent;
+  color: #36508c;
+  font-weight: 800;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.tab-btn img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+.tab-btn.active {
+  background-color: #4663c9;
+  color: #ffffff;
+  border-radius: 12px;
+}
+
+/* --- Seção Parcerias em Destaque --- */
+.destaque-section {
+  background-color: #a7b8e8;
+  border-radius: 16px;
+  padding: 0 12px 16px 12px;
+  position: relative;
+  margin-top: 12px;
+}
+
+.destaque-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-left: -12px;
+  margin-right: -12px;
+  margin-bottom: 14px;
+  background-color: #4663c9;
+  border-radius: 14px 14px 14px 0;
+}
+
+.destaque-titulo-pill {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #d8e1f0;
+  padding: 8px 16px;
+  border-radius: 14px;
+  flex: 1;
+}
+
+.destaque-titulo-pill img {
+  width: 26px;
+  height: 26px;
+}
+
+.destaque-titulo-pill h2 {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: #2c4375;
+}
+
+.btn-ver-todas {
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.82rem;
+  padding: 0 12px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* Grid de Cards dos Parceiros */
+.destaque-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.parceiro-card {
+  background-color: #dce3f0;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.parceiro-foto {
+  width: 100%;
+  height: 88px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.parceiro-info {
+  padding: 10px 6px 10px 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  flex: 1;
+  gap: 10px;
+}
+
+.parceiro-info h3 {
+  margin: 0;
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: #111111;
+  text-align: center;
+  line-height: 1.3;
+}
+
+.status-badge {
+  background-color: #18c973;
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 4px 12px;
+  border-radius: 999px;
+  display: inline-block;
+}
+
+/* --- Seção Suas Contribuições --- */
+.contribuicoes-card {
+  background-color: #e4ebf5;
+  border-radius: 16px;
+  padding: 16px 20px;
+}
+
+.contribuicoes-card h2 {
+  margin: 0 0 16px 0;
+  text-align: center;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #0b0b0b;
+}
+
+.contribuicoes-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  align-items: center;
+}
+
+.metrica-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.metrica-icone {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.metrica-texto {
+  display: flex;
+  flex-direction: column;
+}
+
+.metrica-numero {
+  font-size: 1.45rem;
+  font-weight: 900;
+  color: #0b0b0b;
+  line-height: 1.1;
+}
+
+.numero-sublinhado {
+  border-bottom: 3px solid #1e88e5;
+  display: inline-block;
+  width: fit-content;
+  margin-bottom: 4px;
+}
+
+.metrica-texto p {
+  margin: 4px 0 0 0;
+  font-size: 0.85rem;
+  color: #1f1f1f;
+  line-height: 1.25;
+}
+
+/* --- Banner Sustentável --- */
+.banner-sustentavel {
+  background-color: #e4ebf5;
+  border-radius: 16px;
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  min-height: 85px;
+}
+
+.banner-sustentavel h2 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: #0b0b0b;
+  max-width: 65%;
+  line-height: 1.35;
+}
+
+.banner-terra-img {
+  width: 96px;
+  height: 96px;
+  object-fit: contain;
+  position: absolute;
+  right: 8px;
+  bottom: -4px;
+}
