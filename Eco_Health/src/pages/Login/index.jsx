@@ -1,6 +1,11 @@
-export default function Login() {
- return(
-    <div className="Login">
+import './index.css'
+import { useNavigate } from 'react-router-dom'
+import LoginPage from '/assets/LoginPage.svg'
+
+  export default function Login() {
+    const navigate = useNavigate()
+    return(
+    <div className="Login" style={{ backgroundImage: `url(${LoginPage})` }}>
 
         <div className="Começo">
         <p>Faça login para continuar</p>
@@ -8,9 +13,19 @@ export default function Login() {
 
         <div className="Email">
       <input
-      type="email"
-      placeholder="Digite seu e-mail" required/>       
+       type="email"
+       placeholder="Digite seu e-mail" required/>       
         </div>
+        
+        <div className= "Senha"> 
+        <input
+        type="password"
+        placeholder="Digite sua senha"  required/>
+        </div>
+      
+        <button className="Entrar" onClick={()=>{navigate("/home")}}> Entrar </button>
+        <button className="Cadastrar" onClick={()=>{navigate("/home")}}> Cadastre-se </button>
+
     </div>
  );
 }

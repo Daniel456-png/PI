@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.Login {
+  background-color: #AFE4EE;
+  min-height: 100vh;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+  padding: 20px;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.Começo{
+color:#385BB9;
+font-size: 20px;
+margin-bottom: 40px;
+}
+
+
+.Email input {
+  margin-bottom: 20px;
+  width: 70vw; 
+  padding: 15px;
+
+  background-color: #9995E5;
+  color: white;
+
+  border-radius: 15px;
+  border: none ;
+  
+  outline: none
+ 
+}
+.Email input::placeholder {
+    color: white;
+}
+
+.Senha input {
+  margin-bottom: 20px;
+  width: 70vw; 
+  padding: 15px;
+
+  background-color: #9995E5;
+  color: white;
+
+  border-radius: 15px;
+  border: none ;
+  
+  outline: none
+}
+.Senha input::placeholder {
+    color: white;
+}
+.Entrar{
+  width: 45vw;
+  padding: 10 ;
+  cursor: pointer;
+}
+
+.Cadastrar{
+  border: none;
+  background-color: transparent;
+  color: #390AF3 ;
+  font-weight: 700;
+  font-size: 20px;
+  cursor: pointer;
+}
