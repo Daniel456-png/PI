@@ -1,0 +1,135 @@
+.config-page {
+  min-height: 100vh;
+  background-color: #b4e4f2;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.config-content {
+  flex: 1;
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 18px 16px 96px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+/* Badge "Funções" */
+.config-badge {
+  background-color: #2b00ff;
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: 800;
+  padding: 8px 34px;
+  border-radius: 16px 16px 0 0;
+  text-align: center;
+  z-index: 2;
+}
+
+/* Container Escuro das Funções */
+.config-funcoes-box {
+  width: 100%;
+  background-color: #191546;
+  border-radius: 18px;
+  padding: 20px 18px 54px;
+  box-sizing: border-box;
+  z-index: 1;
+}
+
+.config-funcoes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px 14px;
+  justify-items: center;
+}
+
+.config-icon-card {
+  width: 100%;
+  max-width: 92px;
+  height: 54px;
+  background-color: #f4f6fb;
+  border: none;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.config-icon-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.22);
+}
+
+.config-icon-img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* Card GPS em Tempo Real */
+.config-feature-card {
+  width: 100%;
+  background-color: #7989cc;
+  border-radius: 14px;
+  padding: 16px 20px 22px;
+  margin-top: -34px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  box-sizing: border-box;
+  z-index: 2;
+}
+
+.config-feature-title {
+  margin: 0;
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: 800;
+  text-align: center;
+}
+
+.config-gps-img {
+  width: 85%;
+  max-width: 260px;
+  height: 115px;
+  border-radius: 8px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Card Acessar local */
+.config-local-card {
+  width: 100%;
+  background-color: #7989cc;
+  border-radius: 14px;
+  padding: 14px 20px 18px;
+  margin-top: 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  box-sizing: border-box;
+}
+
+.config-local-title {
+  margin: 0;
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: 800;
+  text-align: center;
+}
+
+.config-local-img {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+  display: block;
+}

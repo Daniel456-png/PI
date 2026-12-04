@@ -9,7 +9,7 @@ import ButtonMenuHome from '../../components/ButtonMenuHome/index.jsx';
 export default function Home() {
   const botao = [
         {'icon': 'rastreabilidade',  'desc': 'Acompanhe o destino dos resíduos.', 'route': '/Rastreabilidade'}, 
-        {'icon': 'mtr',  'desc': 'Emita e consulte documentos de transporte.', 'route': '/home'}, 
+        {'icon': 'Qr code',  'desc': 'Digitalize a seletividade do seu lixo.', 'route': '/Qrcode'}, 
         {'icon': 'treinamento',  'desc': 'Acesse cursos e materiais educativos ', 'route': '/Treinamento'}, 
         {'icon': 'calendario',  'desc': 'Veja coletas, eventos e prazos.', 'route': '/calendario'}, 
         {'icon': 'triagem',  'desc': 'Classifique os resíduos corretamente.', 'route': '/Triagem'}, 

@@ -1,0 +1,78 @@
+.qrcode-page {
+  min-height: 100vh;
+  background-color: #b4e4f2; /* Azul claro do fundo */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.qrcode-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 20px 16px 90px; /* Espaço inferior para não sobrepor a Navbar */
+  gap: 24px;
+}
+
+/* Card Superior */
+.qrcode-banner {
+  width: 100%;
+  max-width: 340px;
+  background-color: #8cb9df;
+  border-radius: 14px;
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  box-sizing: border-box;
+}
+
+.qrcode-banner-icon {
+  width: 130px;
+  height: auto;
+}
+
+.qrcode-banner-text {
+  margin: 0;
+  color: #163d8c;
+  font-size: 1.15rem;
+  font-weight: 800;
+  line-height: 1.3;
+  text-align: left;
+  width: 100%;
+}
+
+/* Área do Scanner */
+.qrcode-scanner {
+  width: 100%;
+  max-width: 340px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.qrcode-scanner-img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+  object-fit: cover;
+}
+
+/* Pill / Aviso Inferior */
+.qrcode-tip {
+  background-color: #a9dfc0;
+  color: #137a3d;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  font-weight: 800;
+  text-align: center;
+  max-width: 300px;
+  width: 100%;
+  box-sizing: border-box;
+}
