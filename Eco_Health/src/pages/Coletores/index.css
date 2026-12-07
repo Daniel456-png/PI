@@ -1,0 +1,270 @@
+.coletores-container {
+  min-height: 100vh;
+  background-color: #a6e3ed;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  padding-bottom: 90px; /* Espaço para a Navbar fixa */
+}
+
+.coletores-content {
+  width: 100%;
+  max-width: 440px;
+  margin: 0 auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-sizing: border-box;
+}
+
+/* --- Banner Superior --- */
+.coletores-banner {
+  background-color: #cbd5ec;
+  border-radius: 16px;
+  padding: 12px 14px 12px 92px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  min-height: 82px;
+  margin-top: 8px;
+}
+
+.banner-personagem {
+  width: 86px;
+  height: 105px;
+  object-fit: contain;
+  position: absolute;
+  left: 8px;
+  bottom: 0;
+}
+
+.banner-texto {
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: #0b0b0b;
+  line-height: 1.4;
+  flex: 1;
+}
+
+.banner-reciclagem {
+  width: 54px;
+  height: 54px;
+  object-fit: contain;
+  flex-shrink: 0;
+  margin-left: 8px;
+}
+
+/* --- Barra de Pesquisa --- */
+.search-bar-wrapper {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 82%;
+  margin: 0 auto;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.search-icon {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+}
+
+.search-bar-wrapper input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 0.92rem;
+  color: #333333;
+  background: transparent;
+}
+
+.search-bar-wrapper input::placeholder {
+  color: #b0b5bd;
+  font-weight: 500;
+}
+
+/* --- Filtros / Categorias --- */
+.filtros-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.filtro-btn {
+  background-color: #8492e6;
+  border: none;
+  border-radius: 14px;
+  padding: 8px 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+.filtro-btn:hover,
+.filtro-btn.active {
+  background-color: #7080df;
+}
+
+.filtro-btn img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+.filtro-btn span {
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+/* --- Cards de Coletores --- */
+.coletores-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.coletor-card {
+  background-color: #cde0f5;
+  border-radius: 16px;
+  padding: 14px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.coletor-avatar {
+  width: 74px;
+  height: 74px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.coletor-detalhes {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.coletor-topo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.coletor-topo h2 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 900;
+  color: #0b0b0b;
+}
+
+.status-online {
+  background-color: #54c76b;
+  color: #ffffff;
+  font-size: 0.68rem;
+  font-weight: 800;
+  padding: 2px 14px;
+  border-radius: 999px;
+}
+
+.coletor-avaliacao {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.coletor-avaliacao img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+.coletor-avaliacao span {
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: #111111;
+}
+
+.coletor-especialidade {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.coletor-especialidade img {
+  width: 44px;
+  height: 36px;
+  object-fit: contain;
+}
+
+.coletor-especialidade span {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: #111111;
+}
+
+.coletor-certificado {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  flex-shrink: 0;
+  margin-top: 18px;
+}
+
+.coletor-certificado img {
+  width: 58px;
+  height: 58px;
+  object-fit: contain;
+}
+
+.coletor-certificado span {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: #0b0b0b;
+}
+
+/* --- Banner EcoHealth Inferior --- */
+.ecohealth-footer-banner {
+  background-color: #b4c2ea;
+  border-radius: 16px;
+  padding: 16px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.ecohealth-logo {
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.ecohealth-footer-banner p {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 800;
+  color: #1b3b82;
+  line-height: 1.35;
+}

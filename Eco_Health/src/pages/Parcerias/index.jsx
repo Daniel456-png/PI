@@ -60,7 +60,7 @@ export default function Parcerias() {
         <section className="destaque-section">
           <div className="destaque-header">
             <div className="destaque-titulo-pill">
-              <img src="/assets/icons/EstrelaBanner.svg" alt="Estrela" />
+              <img src="/assets/icons/Estrela.svg" alt="Estrela" />
               <h2>Parcerias em destaque</h2>
             </div>
             <button type="button" className="btn-ver-todas">

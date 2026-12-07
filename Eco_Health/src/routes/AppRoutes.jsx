@@ -11,6 +11,7 @@ import Login from '../pages/Login/index.jsx';
 import Configuraçao from '../pages/Configuraçao/index.jsx';
 import Qrcode from '../pages/Qrcode/index.jsx';
 import Parcerias from '../pages/Parcerias/index.jsx';
+import Coletores from '../pages/Coletores/index.jsx';
 
 export default function AppRoutes(){
     return(
@@ -29,6 +30,7 @@ export default function AppRoutes(){
                 <Route path='/Configuraçao' element={<Configuraçao/>}/>
                 <Route path='/Qrcode' element={<Qrcode/>}/>
                 <Route path='/Parcerias' element={<Parcerias/>}/>
+                <Route path='/Coletores' element={<Coletores/>}/>
             </Routes>
         </Router>
         </>
