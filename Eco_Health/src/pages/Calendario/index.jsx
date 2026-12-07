@@ -1,146 +1,209 @@
+import { useState } from 'react';
 import Header from '../../components/Header/index.jsx';
-import BannerCalendar from '../../components/BannerCalendar/index.jsx';
-import Calendar from '../../components/Calendar/index.jsx';
 import Navbar from '../../components/NavBar/index.jsx';
 import './index.css';
 
-export default function Calendario() {
-  const coletas = [
-    {
-      id: 1,
-      tipo: 'realizada',
-      titulo: 'Coleta realizada',
-      diaSemana: 'Terça-feira',
-      diaNumero: '03',
-      mes: 'Julho',
-      empresa: 'Unimed',
-      iconeEmpresa: '🌲',
-      caminhao: '🚛',
-    },
-    {
-      id: 2,
-      tipo: 'proxima',
-      titulo: 'Proxima coleta',
-      diaSemana: 'Terça-feira',
-      diaNumero: '10',
-      mes: 'Julho',
-      empresa: '',
-      iconeEmpresa: '',
-      caminhao: '🚛',
-    },
-    {
-      id: 3,
-      tipo: 'agendada',
-      titulo: 'Coleta agendada',
-      diaSemana: 'Terça-feira',
-      diaNumero: '17',
-      mes: 'Julho',
-      empresa: 'labcenter',
-      subtituloEmpresa: 'Laboratório de Análises Clínicas',
-      iconeEmpresa: '🧪',
-      caminhao: '🚛',
-    },
-  ];
+const DIAS_SEMANA = ['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sab'];
+const DIAS_MES = Array.from({ length: 31 }, (_, i) =>
+  String(i + 1).padStart(2, '0')
+);
+const DIAS_DESTAQUE = new Set(['03', '10', '17']);
 
-  const realizada = coletas.find((item) => item.tipo === 'realizada');
-  const proxima = coletas.find((item) => item.tipo === 'proxima');
-  const agendada = coletas.find((item) => item.tipo === 'agendada');
+const COLETAS = {
+  realizada: {
+    tipo: 'realizada',
+    titulo: 'Coleta realizada',
+    diaSemana: 'Terça-feira',
+    diaNumero: '03',
+    mes: 'Julho',
+    empresa: 'Unimed',
+    logoEmpresa: '/assets/icons/Unimed.svg',
+  },
+  proxima: {
+    tipo: 'proxima',
+    titulo: 'Próxima coleta',
+    diaSemana: 'Terça-feira',
+    diaNumero: '10',
+    mes: 'Julho',
+  },
+  agendada: {
+    tipo: 'agendada',
+    titulo: 'Coleta agendada',
+    diaSemana: 'Terça-feira',
+    diaNumero: '17',
+    mes: 'Julho',
+    empresa: 'labcenter',
+    subtituloEmpresa: 'Laboratório de Análises Clínicas',
+    logoEmpresa: '/assets/icons/Labcenter.svg',
+  },
+};
+
+function CaminhaoColeta({ className = '' }) {
+  return (
+    <img
+      src="/assets/icons/ColetoresHeader.svg"
+      alt="Caminhão de coleta"
+      className={`caminhao-img ${className}`}
+    />
+  );
+}
+
+export default function Calendario() {
+  const [diaSelecionado, setDiaSelecionado] = useState('10');
 
   return (
     <div className="calendario-page">
-          <Header
-           logo="/assets/icons/calendario.svg"
-           title="Calendario"
-           />
-      <BannerCalendar />
-      <Calendar />
+      <Header logo="/assets/icons/Calendario.svg" title="Calendario" />
 
-      <section className="coletas-section" aria-label="Resumo de coletas">
-        <div className="coletas-header">
-          <span className="coletas-icone" aria-hidden="true">
-            🗓️
-          </span>
-          <h2 className="coletas-titulo">Coletas</h2>
-        </div>
+      <main className="calendario-content">
+        {/* Banner superior */}
+        <section className="banner-proxima-coleta" aria-label="Próxima coleta">
+          <CaminhaoColeta className="banner-caminhao" />
 
-        <div className="coletas-grid-topo">
-          {/* Card 1: Coleta realizada */}
-          {realizada && (
-            <article className="coleta-card coleta-card--branco">
-              <div className="coleta-data coleta-data--verde">
-                <span>{realizada.diaSemana}</span>
-                <strong>{realizada.diaNumero}</strong>
-                <span>{realizada.mes}</span>
-              </div>
+          <div className="banner-info">
+            <p className="banner-titulo">
+              Proxima coleta
+              <br />
+              10 de julho <span className="banner-hora">8:00</span>
+            </p>
 
-              <div className="coleta-conteudo-direita">
-                <h3 className="coleta-status coleta-status--verde">
-                  {realizada.titulo}
-                </h3>
-                <div className="coleta-rodape-empresa">
-                  <span className="coleta-caminhao" aria-hidden="true">
-                    {realizada.caminhao}
-                  </span>
-                  <span className="coleta-empresa-unimed">
-                    {realizada.empresa}{' '}
-                    <span aria-hidden="true">{realizada.iconeEmpresa}</span>
-                  </span>
+            <div className="banner-selo-empresa">
+              <img src="/assets/icons/Unimed.svg" alt="Unimed" />
+            </div>
+          </div>
+        </section>
+
+        {/* Card do Calendário */}
+        <section className="calendario-card" aria-label="Calendário de julho">
+          <div className="calendario-topo">
+            <h2 className="calendario-subtitulo">Proxima coleta</h2>
+
+            <div className="calendario-setas">
+              <button
+                type="button"
+                className="seta-btn"
+                aria-label="Mês anterior"
+              >
+                ←
+              </button>
+              <button
+                type="button"
+                className="seta-btn"
+                aria-label="Próximo mês"
+              >
+                →
+              </button>
+            </div>
+          </div>
+
+          <div className="calendario-dias-semana">
+            {DIAS_SEMANA.map((dia) => (
+              <span key={dia}>{dia}</span>
+            ))}
+          </div>
+
+          <div className="calendario-painel-dias">
+            <div className="calendario-grade-dias">
+              {DIAS_MES.map((dia) => {
+                const isDestaque = DIAS_DESTAQUE.has(dia);
+                const isSelecionado = diaSelecionado === dia;
+
+                return (
+                  <button
+                    key={dia}
+                    type="button"
+                    onClick={() => setDiaSelecionado(dia)}
+                    className={[
+                      'dia-btn',
+                      isDestaque ? 'dia-btn--destaque' : '',
+                      isSelecionado ? 'dia-btn--selecionado' : '',
+                    ]
+                      .filter(Boolean)
+                      .join(' ')}
+                  >
+                    {dia}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+
+        {/* Seção Coletas */}
+        <section className="coletas-bloco" aria-label="Resumo de coletas">
+          <div className="coletas-cabecalho">
+            <img src="/assets/icons/Calendario.svg" alt="" aria-hidden="true" />
+            <h2>Coletas</h2>
+          </div>
+
+          <div className="coletas-linha-superior">
+            {/* Coleta realizada */}
+            <article className="coleta-box coleta-box--branco coleta-box--realizada">
+              <div className="coleta-topo-inline">
+                <div className="data-stack data-stack--verde">
+                  <span className="data-semana">{COLETAS.realizada.diaSemana}</span>
+                  <strong className="data-dia">{COLETAS.realizada.diaNumero}</strong>
+                  <span className="data-mes">{COLETAS.realizada.mes}</span>
+                </div>
+
+                <div className="coleta-detalhe-direita">
+                  <h3 className="coleta-rotulo">{COLETAS.realizada.titulo}</h3>
+                  <div className="coleta-empresa-linha">
+                    <CaminhaoColeta className="caminhao-mini" />
+                    <img
+                      src={COLETAS.realizada.logoEmpresa}
+                      alt={COLETAS.realizada.empresa}
+                      className="logo-unimed-inline"
+                    />
+                  </div>
                 </div>
               </div>
             </article>
-          )}
 
-          {/* Card 2: Próxima coleta */}
-          {proxima && (
-            <article className="coleta-card coleta-card--menta">
-              <h3 className="coleta-status coleta-status--verde">
-                {proxima.titulo}
-              </h3>
+            {/* Próxima coleta */}
+            <article className="coleta-box coleta-box--menta coleta-box--proxima">
+              <h3 className="coleta-rotulo">{COLETAS.proxima.titulo}</h3>
 
-              <div className="coleta-proxima-corpo">
-                <div className="coleta-data coleta-data--azul">
-                  <span>{proxima.diaSemana}</span>
-                  <div>
-                    <strong>{proxima.diaNumero}</strong> <span>{proxima.mes}</span>
+              <div className="proxima-rodape">
+                <div className="data-stack data-stack--ciano">
+                  <span className="data-semana">{COLETAS.proxima.diaSemana}</span>
+                  <div className="data-dia-mes">
+                    <strong className="data-dia">{COLETAS.proxima.diaNumero}</strong>
+                    <span className="data-mes">{COLETAS.proxima.mes}</span>
                   </div>
                 </div>
 
-                <span className="coleta-caminhao" aria-hidden="true">
-                  {proxima.caminhao}
-                </span>
+                <CaminhaoColeta className="caminhao-mini" />
               </div>
             </article>
-          )}
-        </div>
+          </div>
 
-        {/* Card 3: Coleta agendada */}
-        {agendada && (
-          <article className="coleta-card coleta-card--branco coleta-card--agendada">
-            <div className="coleta-data coleta-data--verde">
-              <span>{agendada.diaSemana}</span>
-              <strong>{agendada.diaNumero}</strong>
-              <span>{agendada.mes}</span>
-            </div>
-
-            <div className="coleta-agendada-centro">
-              <h3 className="coleta-status coleta-status--verde">
-                {agendada.titulo}
-              </h3>
-              <span className="coleta-caminhao coleta-caminhao--lg" aria-hidden="true">
-                {agendada.caminhao}
-              </span>
-            </div>
-
-            <div className="coleta-lab-box">
-              <div className="coleta-lab-marca">
-                <span aria-hidden="true">{agendada.iconeEmpresa}</span>
-                <strong>{agendada.empresa}</strong>
+          {/* Coleta agendada */}
+          <article className="coleta-box coleta-box--branco coleta-box--agendada">
+            <div className="agendada-grid">
+              <div className="data-stack data-stack--verde">
+                <span className="data-semana">{COLETAS.agendada.diaSemana}</span>
+                <strong className="data-dia">{COLETAS.agendada.diaNumero}</strong>
+                <span className="data-mes">{COLETAS.agendada.mes}</span>
               </div>
-              <small>{agendada.subtituloEmpresa}</small>
+
+              <div className="agendada-centro">
+                <h3 className="coleta-rotulo">{COLETAS.agendada.titulo}</h3>
+                <CaminhaoColeta className="caminhao-agendada" />
+              </div>
+
+              <div className="agendada-lab">
+                <img
+                  src={COLETAS.agendada.logoEmpresa}
+                  alt={COLETAS.agendada.empresa}
+                  className="logo-labcenter"
+                />
+                <small>{COLETAS.agendada.subtituloEmpresa}</small>
+              </div>
             </div>
           </article>
-        )}
-      </section>
+        </section>
+      </main>
 
       <Navbar />
     </div>
