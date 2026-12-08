@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import Header from '../../components/Header/index.jsx';
-import Navbar from '../../components/NavBar/index.jsx';
 import './index.css';
 
 const UNIDADES_SAUDE = [
@@ -20,32 +19,33 @@ const TIPOS_RESIDUO = [
   {
     id: 'comum',
     nome: 'Comum',
-    icone: '🗑️',
+    icone: '/assets/icons/LixoTriagem.svg',
   },
   {
     id: 'reciclavel',
     nome: 'Recíclavel',
-    icone: '🧍🏾‍♂️',
+    icone: '/assets/icons/ReciclavelTriagem.svg',
   },
   {
     id: 'infectante',
     nome: 'Infectante',
-    icone: '🦠',
+    icone: '/assets/icons/InfectanteTriagem.svg',
   },
   {
     id: 'perfurocortante',
     nome: 'Perforucortante',
-    icone: '💉',
+    // Substitua pelo nome exato do SVG de perfurocortante quando estiver na pasta /assets/icons/
+    icone: '/assets/icons/Perfurocortante.svg',
   },
   {
     id: 'quimico',
     nome: 'Quimico',
-    icone: '🧪',
+    icone: '/assets/icons/QuimicoTriagem.svg',
   },
   {
     id: 'radioativo',
     nome: 'Radioativo',
-    icone: '☢️',
+    icone: '/assets/icons/RadiativoTriagem.svg',
   },
 ];
 
@@ -74,33 +74,34 @@ export default function Triagem() {
   };
 
   return (
-    <div className="triagem-tela">
-          <Header
-            logo="/assets/icons/lixo_home.svg"
-            title="Triagem"
-            />
+    <div className="triagem-page">
+      <Header logo="/assets/icons/lixo_home.svg" title="Triagem" />
 
-      <main className="triagem-conteudo">
-        {/* Topo: Bem-vindo e preencha + símbolo de reciclagem */}
-        <section className="triagem-topo">
-          <h1 className="triagem-boas-vindas">Bem-vindo e preencha</h1>
-          <span className="triagem-simbolo-reciclagem" aria-hidden="true">
-            ♻️
-          </span>
+      <main className="triagem-content">
+        {/* Banner Boas-vindas */}
+        <section className="triagem-banner-topo">
+          <h1>Bem-vindo e preencha</h1>
+          <img
+            src="/assets/icons/ReciclagemBanner.svg"
+            alt="Reciclagem"
+            className="triagem-banner-icone"
+          />
         </section>
 
-        {/* Unidade de saúde */}
-        <section className="triagem-campo-card">
-          <div className="triagem-campo-cabecalho">
-            <span className="triagem-icone-saude" aria-hidden="true">
-              💙
-            </span>
-            <label htmlFor="unidade-select" className="triagem-campo-titulo">
+        {/* Unidade de Saúde */}
+        <section className="triagem-campo-box">
+          <div className="triagem-campo-topo">
+            <img
+              src="/assets/icons/UnidadeDeSaude.svg"
+              alt="Unidade de saúde"
+              className="triagem-campo-icone"
+            />
+            <label htmlFor="unidade-select" className="triagem-campo-label">
               Unidade de saúde
             </label>
           </div>
 
-          <div className="triagem-select-box">
+          <div className="triagem-select-wrap">
             <select
               id="unidade-select"
               className="triagem-select"
@@ -114,24 +115,26 @@ export default function Triagem() {
                 </option>
               ))}
             </select>
-            <span className="triagem-seta" aria-hidden="true">
+            <span className="triagem-chevron" aria-hidden="true">
               ⌄
             </span>
           </div>
         </section>
 
         {/* Setor */}
-        <section className="triagem-campo-card">
-          <div className="triagem-campo-cabecalho">
-            <span className="triagem-icone-pin" aria-hidden="true">
-              📍
-            </span>
-            <label htmlFor="setor-select" className="triagem-campo-titulo">
+        <section className="triagem-campo-box">
+          <div className="triagem-campo-topo">
+            <img
+              src="/assets/icons/Setor.svg"
+              alt="Setor"
+              className="triagem-campo-icone"
+            />
+            <label htmlFor="setor-select" className="triagem-campo-label">
               Setor
             </label>
           </div>
 
-          <div className="triagem-select-box">
+          <div className="triagem-select-wrap">
             <select
               id="setor-select"
               className="triagem-select"
@@ -145,60 +148,66 @@ export default function Triagem() {
                 </option>
               ))}
             </select>
-            <span className="triagem-seta" aria-hidden="true">
+            <span className="triagem-chevron" aria-hidden="true">
               ⌄
             </span>
           </div>
         </section>
 
         {/* Tipos de Resíduos */}
-        <section className="residuos-painel">
-          <div className="residuos-faixa-titulo">
+        <section className="residuos-card" aria-label="Tipos de Resíduos">
+          <div className="residuos-cabecalho">
             <h2>Tipos de Resíduos</h2>
           </div>
 
-          <div className="residuos-grade">
+          <div className="residuos-grid">
             {TIPOS_RESIDUO.map((item) => {
-              const selecionado = residuoSelecionado === item.id;
+              const ativo = residuoSelecionado === item.id;
 
               return (
                 <button
                   key={item.id}
                   type="button"
                   onClick={() => setResiduoSelecionado(item.id)}
-                  className={`residuo-item ${selecionado ? 'residuo-item--ativo' : ''}`}
+                  className={`residuo-btn ${ativo ? 'residuo-btn--ativo' : ''}`}
                 >
-                  <span className="residuo-item-icone" aria-hidden="true">
-                    {item.icone}
-                  </span>
-                  <span className="residuo-item-nome">{item.nome}</span>
+                  <img
+                    src={item.icone}
+                    alt={item.nome}
+                    className="residuo-img"
+                  />
+                  <span className="residuo-nome">{item.nome}</span>
                 </button>
               );
             })}
           </div>
         </section>
 
-        {/* Pill de Status / Usuário Kleber */}
-        <section className="status-usuario-pill" aria-label="Status da seleção">
-          <div className="status-usuario-avatar-bloco">
-            <div className="status-usuario-avatar" aria-hidden="true">
-              🧑🏾‍🦱
-            </div>
-            <span className="status-usuario-nome">Kleber</span>
+        {/* Pill Status / Usuário Kleber */}
+        <section className="kleber-status-pill" aria-label="Status do coletor">
+          <img
+            src="/assets/icons/coletor.svg"
+            alt="Kleber"
+            className="kleber-avatar"
+          />
+
+          <div className="kleber-info">
+            <span className="kleber-status">selecionado</span>
+            <strong className="kleber-nome">Kleber</strong>
           </div>
 
-          <span className="status-usuario-texto">selecionado</span>
-
-          <span className="status-usuario-lixeira" aria-hidden="true">
-            🗑️
-          </span>
+          <img
+            src="/assets/icons/LixoTriagem.svg"
+            alt="Resíduo"
+            className="kleber-lixeira-img"
+          />
         </section>
 
-        {/* Botões Cancelar e Iniciar Tragem */}
-        <footer className="triagem-rodape-botoes">
+        {/* Ações Inferiores */}
+        <footer className="triagem-acoes">
           <button
             type="button"
-            className="btn-acao btn-acao--cancelar"
+            className="btn-triagem btn-cancelar"
             onClick={handleCancelar}
           >
             Cancelar
@@ -206,10 +215,10 @@ export default function Triagem() {
 
           <button
             type="button"
-            className="btn-acao btn-acao--iniciar"
+            className="btn-triagem btn-iniciar"
             onClick={handleIniciarTriagem}
           >
-            Iniciar Tragem
+            Iniciar Triagem
           </button>
         </footer>
       </main>

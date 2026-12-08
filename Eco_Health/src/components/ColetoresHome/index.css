@@ -1,35 +1,196 @@
-.coletor-card{
-    background-color: #8B94CD;
-    border-radius: 10px;
-    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
-    padding: 10px;
-    color: #000;
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
+.coletor-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 3px 10px rgba(19, 27, 94, 0.08);
+  border: 1px solid rgba(70, 99, 201, 0.14);
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  box-sizing: border-box;
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
 }
 
-.coletor-card .column{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
+.coletor-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(19, 27, 94, 0.12);
 }
 
-.coletor-card .column-row{
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
+/* --- Cabeçalho do Card --- */
+.coletor-card-header {
+  background-color: transparent;
+  padding: 0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
 }
 
-.disponivel{
-    color: #19982A
+.coletor-perfil {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
 }
 
-.estatisticas{
-    background-color: #DDDADA
+.coletor-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2.5px solid #4663c9;
+  flex-shrink: 0;
+}
+
+.coletor-identidade {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+  min-width: 0;
+}
+
+.coletor-nome {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #131b5e;
+}
+
+.coletor-cidade {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #4663c9;
+}
+
+.coletor-telefone {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #475569;
+  white-space: nowrap;
+  margin-top: 2px;
+}
+
+/* --- Badge de Status --- */
+.coletor-status-badge {
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.status--disponivel {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+.status--indisponivel {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+/* --- Bloco de Estatísticas --- */
+.coletor-stats-wrapper {
+  background-color: #eef4fc;
+  border-radius: 12px;
+  padding: 8px 10px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.coletor-stats-titulo {
+  font-size: 0.74rem;
+  font-weight: 800;
+  color: #3b4f8c;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.coletor-stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.stat-box {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 6px 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 1px 3px rgba(19, 27, 94, 0.05);
+}
+
+.stat-box img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.stat-info {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.stat-info strong {
+  font-size: 0.92rem;
+  font-weight: 900;
+  color: #131b5e;
+}
+
+.stat-info small {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #64748b;
+}
+
+/* --- Botões Inferiores --- */
+.coletor-card-acoes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.btn-coletor {
+  border-radius: 10px;
+  padding: 8px 12px;
+  font-size: 0.82rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background-color 0.16s ease, transform 0.12s ease;
+}
+
+.btn-coletor:active {
+  transform: scale(0.98);
+}
+
+.btn-coletor--secundario {
+  background-color: #eef2ff;
+  color: #2b44a8;
+  border: 1px solid #c7d2fe;
+}
+
+.btn-coletor--secundario:hover {
+  background-color: #e0e7ff;
+}
+
+.btn-coletor--primario {
+  background-color: #1b2a78;
+  color: #ffffff;
+  border: none;
+}
+
+.btn-coletor--primario:hover:not(:disabled) {
+  background-color: #2b44a8;
+}
+
+.btn-coletor--primario:disabled {
+  background-color: #94a3b8;
+  cursor: not-allowed;
 }

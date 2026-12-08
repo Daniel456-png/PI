@@ -1,262 +1,255 @@
-.triagem-tela {
+.triagem-page {
   min-height: 100vh;
-  background-color: #9bbcf5;
-  padding-bottom: 24px;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-}
-
-.triagem-conteudo {
-  max-width: 430px;
-  margin: 0 auto;
-  padding: 10px 14px 16px;
+  background: linear-gradient(180deg, #8bd5f5 0%, #c8ecfc 50%, #45a9e6 100%);
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  padding-bottom: 32px;
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
 }
 
-/* --- TOPO --- */
-.triagem-topo {
+.triagem-content {
+  width: 100%;
+  max-width: 430px;
+  margin: 0 auto;
+  padding: 12px 14px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-sizing: border-box;
+}
+
+/* --- Banner Boas-vindas --- */
+.triagem-banner-topo {
+  background-color: #21379c;
+  border-radius: 14px;
+  padding: 6px 16px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
-  padding: 2px 6px;
+  box-shadow: 0 3px 8px rgba(16, 28, 88, 0.16);
 }
 
-.triagem-boas-vindas {
+.triagem-banner-topo h1 {
   margin: 0;
-  font-size: 1.48rem;
-  font-weight: 700;
   color: #ffffff;
-  text-shadow: 0 2px 5px rgba(15, 45, 95, 0.22);
+  font-size: 1.2rem;
+  font-weight: 800;
 }
 
-.triagem-simbolo-reciclagem {
-  font-size: 3.1rem;
-  line-height: 1;
+.triagem-banner-icone {
+  width: 46px;
+  height: 46px;
+  object-fit: contain;
+  flex-shrink: 0;
 }
 
-/* --- CAMPOS UNIDADE E SETOR --- */
-.triagem-campo-card {
-  background-color: rgba(255, 255, 255, 0.86);
+/* --- Campos (Unidade de Saúde e Setor) --- */
+.triagem-campo-box {
+  background-color: #ffffff;
   border-radius: 16px;
-  padding: 10px 14px 14px;
-  box-shadow: 0 4px 10px rgba(15, 42, 92, 0.1);
+  padding: 10px 14px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-shadow: 0 2px 7px rgba(16, 28, 88, 0.08);
 }
 
-.triagem-campo-cabecalho {
+.triagem-campo-topo {
   display: flex;
   align-items: center;
   gap: 10px;
-  margin-bottom: 8px;
 }
 
-.triagem-icone-saude {
+.triagem-campo-icone {
   width: 34px;
   height: 34px;
-  border-radius: 50%;
-  background-color: #1672cf;
-  color: #ffffff;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1.05rem;
+  object-fit: contain;
   flex-shrink: 0;
 }
 
-.triagem-icone-pin {
-  font-size: 1.7rem;
-  line-height: 1;
-  flex-shrink: 0;
+.triagem-campo-label {
+  color: #2952a3;
+  font-size: 1.15rem;
+  font-weight: 800;
 }
 
-.triagem-campo-titulo {
-  font-size: 1.25rem;
-  font-weight: 700;
-  color: #3a6ea5;
-  cursor: pointer;
-}
-
-.triagem-select-box {
+.triagem-select-wrap {
   position: relative;
-  display: flex;
-  align-items: center;
-  margin-left: 38px;
+  margin-left: 44px;
 }
 
 .triagem-select {
   width: 100%;
-  height: 38px;
-  border: none;
-  border-radius: 5px;
-  background-color: #e4e6f2;
-  color: #556987;
-  font-size: 0.92rem;
-  font-weight: 600;
-  padding: 0 34px 0 12px;
   appearance: none;
   -webkit-appearance: none;
-  outline: none;
-  cursor: pointer;
-}
-
-.triagem-seta {
-  position: absolute;
-  right: 10px;
-  font-size: 1.4rem;
+  background-color: #e4e7f2;
+  color: #465785;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 34px 8px 12px;
+  font-size: 0.92rem;
   font-weight: 700;
-  color: #1d2cf0;
-  pointer-events: none;
-  line-height: 1;
+  cursor: pointer;
+  outline: none;
 }
 
-/* --- TIPOS DE RESÍDUOS --- */
-.residuos-painel {
-  background-color: #6271ad;
-  border-radius: 18px;
+.triagem-chevron {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-58%);
+  color: #1c24b8;
+  font-size: 1.3rem;
+  font-weight: 800;
+  pointer-events: none;
+}
+
+/* --- Tipos de Resíduos --- */
+.residuos-card {
+  background-color: #5c68b8;
+  border-radius: 16px;
   overflow: hidden;
   padding-bottom: 14px;
-  box-shadow: 0 5px 14px rgba(18, 28, 74, 0.2);
+  box-shadow: 0 3px 9px rgba(16, 28, 88, 0.14);
 }
 
-.residuos-faixa-titulo {
-  background-color: #10195c;
-  padding: 10px 14px;
+.residuos-cabecalho {
+  background-color: #151f78;
+  padding: 8px 12px;
   text-align: center;
 }
 
-.residuos-faixa-titulo h2 {
+.residuos-cabecalho h2 {
   margin: 0;
-  font-size: 1.35rem;
-  font-weight: 700;
   color: #ffffff;
+  font-size: 1.2rem;
+  font-weight: 800;
 }
 
-.residuos-grade {
+.residuos-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 10px;
-  padding: 14px 12px 0;
+  padding: 12px 12px 0;
 }
 
-.residuo-item {
+.residuo-btn {
   background-color: #ffffff;
   border: 2px solid transparent;
-  border-radius: 14px;
-  padding: 10px 6px;
-  min-height: 98px;
-  cursor: pointer;
+  border-radius: 12px;
+  padding: 8px 4px 6px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: space-between;
-  gap: 6px;
-  box-shadow: 0 3px 8px rgba(15, 23, 42, 0.16);
-  transition: transform 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+  gap: 4px;
+  min-height: 82px;
+  cursor: pointer;
+  transition: transform 0.14s ease, border-color 0.15s ease, box-shadow 0.15s ease;
 }
 
-.residuo-item:hover {
-  transform: translateY(-2px);
+.residuo-btn:hover {
+  transform: translateY(-1px);
 }
 
-.residuo-item--ativo {
-  border-color: #16a34a;
-  background-color: #f0fdf4;
+.residuo-btn--ativo {
+  border-color: #16c92c;
+  box-shadow: 0 0 0 2px rgba(22, 201, 44, 0.25);
 }
 
-.residuo-item-icone {
-  font-size: 2rem;
+.residuo-img {
+  width: 52px;
+  height: 46px;
+  object-fit: contain;
+}
+
+.residuo-nome {
+  color: #1d4ed8;
+  font-size: 0.78rem;
+  font-weight: 800;
   line-height: 1.1;
-}
-
-.residuo-item-nome {
-  font-size: 0.85rem;
-  font-weight: 700;
-  color: #365d9c;
-  line-height: 1.15;
   text-align: center;
 }
 
-/* --- PILL USUÁRIO KLEBER --- */
-.status-usuario-pill {
-  background-color: #8f9cc9;
-  border-radius: 26px;
-  padding: 6px 14px 6px 6px;
+/* --- Pill Status Kleber --- */
+.kleber-status-pill {
+  background-color: #9ba5d6;
+  border-radius: 999px;
+  padding: 4px 18px 4px 6px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 8px;
-  box-shadow: 0 4px 10px rgba(15, 23, 42, 0.16);
+  gap: 10px;
+  width: 86%;
+  margin: 2px auto 0;
+  box-shadow: 0 2px 7px rgba(16, 28, 88, 0.12);
 }
 
-.status-usuario-avatar-bloco {
+.kleber-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.kleber-info {
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: flex-start;
+  line-height: 1.1;
+  flex: 1;
 }
 
-.status-usuario-avatar {
-  width: 48px;
-  height: 48px;
-  border-radius: 50%;
-  background-color: #15803d;
-  border: 2px solid #ffffff;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1.65rem;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+.kleber-status {
+  color: #13b81e;
+  font-size: 1.1rem;
+  font-weight: 900;
 }
 
-.status-usuario-nome {
-  margin-top: -10px;
-  font-size: 0.95rem;
-  font-weight: 700;
+.kleber-nome {
   color: #ffffff;
-  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.55);
-}
-
-.status-usuario-texto {
-  font-size: 1.35rem;
+  font-size: 1.05rem;
   font-weight: 800;
-  color: #17c91d;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.15);
 }
 
-.status-usuario-lixeira {
-  font-size: 2.2rem;
-  line-height: 1;
+.kleber-lixeira-img {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  flex-shrink: 0;
 }
 
-/* --- BOTÕES INFERIORES --- */
-.triagem-rodape-botoes {
+/* --- Botões Inferiores --- */
+.triagem-acoes {
   display: grid;
-  grid-template-columns: 1fr 1.25fr;
+  grid-template-columns: 0.85fr 1.15fr;
   gap: 14px;
-  margin-top: 2px;
+  margin-top: 6px;
 }
 
-.btn-acao {
-  height: 50px;
+.btn-triagem {
   border: none;
   border-radius: 14px;
-  font-size: 1.25rem;
-  font-weight: 700;
+  padding: 12px 14px;
+  font-size: 1.15rem;
+  font-weight: 800;
   cursor: pointer;
-  box-shadow: 0 4px 10px rgba(15, 23, 42, 0.22);
-  transition: transform 0.15s ease, opacity 0.15s ease;
+  box-shadow: 0 3px 8px rgba(16, 28, 88, 0.18);
+  transition: transform 0.14s ease, opacity 0.15s ease;
 }
 
-.btn-acao:active {
-  transform: scale(0.98);
+.btn-triagem:hover {
+  transform: translateY(-1px);
+  opacity: 0.96;
 }
 
-.btn-acao--cancelar {
+.btn-cancelar {
   background-color: #ffffff;
-  color: #1956f0;
+  color: #1b56e6;
 }
 
-.btn-acao--iniciar {
-  background-color: #192259;
+.btn-iniciar {
+  background-color: #18235c;
   color: #ffffff;
 }
