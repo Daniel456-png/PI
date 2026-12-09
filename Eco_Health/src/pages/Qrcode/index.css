@@ -1,6 +1,6 @@
 .qrcode-page {
   min-height: 100vh;
-  background-color: #b4e4f2; /* Azul claro do fundo */
+ background: linear-gradient(180deg, #8bd5f5 0%, #c8ecfc 50%, #45a9e6 100%);
   display: flex;
   flex-direction: column;
   justify-content: space-between;

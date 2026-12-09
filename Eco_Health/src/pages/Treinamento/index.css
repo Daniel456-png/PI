@@ -1,6 +1,6 @@
 .treinamento-container {
   min-height: 100vh;
-  background-color: #9bbcf5;
+  background: linear-gradient(180deg, #8bd5f5 0%, #c8ecfc 50%, #45a9e6 100%);
   display: flex;
   flex-direction: column;
   padding-bottom: 80px; /* Espaço para a Navbar */

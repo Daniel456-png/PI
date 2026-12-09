@@ -4,7 +4,7 @@
   display: flex;
   justify-content: center;
   padding: 18px 10px calc(92px + env(safe-area-inset-bottom));
-  background-color: #9bbcf5;
+  background: linear-gradient(180deg, #8bd5f5 0%, #c8ecfc 50%, #45a9e6 100%);
   color: #080808;
   font-family: Arial, Helvetica, sans-serif;
 }
