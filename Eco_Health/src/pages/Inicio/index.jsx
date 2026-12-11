@@ -10,7 +10,7 @@ export default function Inicio() {
      <h3 className="nome-app">Nosso aplicativo</h3>
 
     <button className="Entrar" onClick={()=>{navigate("/login")}}> Fazer login </button>
-    <button className="Criar-conta" onClick={()=>{navigate("/home")}}> Criar Conta </button>
+    <button className="Criar-conta" onClick={()=>{navigate("/cadastro")}}> Criar Conta </button>
     </div>
   );
 }

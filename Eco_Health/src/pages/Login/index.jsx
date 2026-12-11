@@ -18,13 +18,12 @@ import LoginPage from '/assets/LoginPage.svg'
         </div>
         
         <div className= "Senha"> 
-        <input
-        type="password"
-        placeholder="Digite sua senha"  required/>
-        </div>
-      
+       <input
+       type="password"
+       placeholder="Digite sua senha" required/>  
+        </div>        
         <button className="Entrar" onClick={()=>{navigate("/home")}}> Entrar </button>
-        <button className="Cadastrar" onClick={()=>{navigate("/home")}}> Cadastre-se </button>
+        <button className="Cadastrar" onClick={()=>{navigate("/cadastro")}}> Cadastre-se </button>
 
     </div>
  );
